@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0081/chant/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附錄詩詩天氣清和野有甘瓜書鈔百五十四霖雨詩霖雨詩啾啾絲竹作伶人奏奇祕悲歌浩流風實響回秋氣
+  hash: sha256:4d1aa78da58fc305f171d48289ccfa65622de9baadafcc17ad1aad78f71aa45f
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0081_CHANT_003-1a.1-h}
+metadata:
+  title: 張協集二卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0081.xml
+hash: sha256:ae934b18665771f3d89eba856032115f5f07268b8c47b580762cfcfc12638a91
