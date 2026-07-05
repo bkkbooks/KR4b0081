@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 附録詩詩天氣清和野有甘瓜書鈔百五十四霖雨詩霖雨詩啾啾絲竹作伶人奏奇祕悲歌浩流風實響回秋氣
-  hash: sha256:187eb22e8c8176baa7906899d78b55c39172a4ffc721b02f9945b72e4c391cfd
+  text: 附錄詩詩天氣清和野有甘瓜書鈔百五十四霖雨詩霖雨詩啾啾絲竹作伶人奏奇祕悲歌浩流風實響回秋氣
+  hash: sha256:4d1aa78da58fc305f171d48289ccfa65622de9baadafcc17ad1aad78f71aa45f
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR4b0081_CHANT_003-1a.1-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR4b0081.xml
-hash: sha256:7e75604a263c24fb1cb5162654beb92a07359252b9226300ecbc0fd53677df55
+hash: sha256:ae934b18665771f3d89eba856032115f5f07268b8c47b580762cfcfc12638a91
